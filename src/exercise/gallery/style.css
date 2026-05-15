@@ -1,0 +1,29 @@
+.row:after {
+    content: "";
+    clear: both;
+    display: table;
+}
+.gallery-item {
+    width: 25%;
+    float: left;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+@media only screen and (max-width: 700px){
+    .gallery-item {
+        width: 50%;
+    }
+}
+
+@media only screen and (max-width: 500px){
+    .gallery-item {
+        width: 100%;
+    }
+}

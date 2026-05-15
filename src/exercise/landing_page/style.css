@@ -1,0 +1,47 @@
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 14px; }
+
+/* Promo bar */
+.promo-bar { background-color: #0067b8; color: white; font-size: 0.9rem; text-align: center; padding: 10px 0; }
+.promo-bar a { color: white; text-decoration: underline; }
+
+/* Navbar */
+.navbar-brand img { width: 108px; margin-right: 10px; }
+.nav-link { color: #000 !important; font-size: 13px; padding: 0.5rem 1rem !important; }
+.nav-link:hover { text-decoration: underline; }
+.shop-deals-btn { background-color: #0067b8; color: white !important; font-weight: 500; padding: 5px 15px !important; margin-left: 10px; }
+
+/* Animation Toggle Bar */
+.animation-bar { background-color: #f2f2f2; padding: 8px 0; font-size: 12px; }
+.form-check-input:checked { background-color: #0067b8; border-color: #0067b8; }
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(180deg, #e7effa 0%, #ffffff 100%);
+    padding: 60px 0;
+    text-align: center;
+}
+.copilot-logo { width: 120px; margin-bottom: 20px; }
+.hero-title { font-size: 3.5rem; font-weight: bold; color: #2f353a; margin-bottom: 20px; }
+.hero-desc { max-width: 800px; margin: 0 auto; font-size: 1.1rem; color: #333; }
+
+/* Footer */
+.footer-main { background-color: #f2f2f2; padding: 40px 0 20px; color: #616161; }
+.footer-main h6 { color: #616161; font-size: 15px; font-weight: 600; margin-bottom: 20px; }
+.footer-main ul li { margin-bottom: 15px; }
+.footer-main ul li a { color: #616161; font-size: 12px; text-decoration: none; }
+.footer-main ul li a:hover { text-decoration: underline; }
+
+.footer-bottom { background-color: #f2f2f2; font-size: 12px; color: #616161; padding-bottom: 20px; }
+.footer-bottom a { color: #616161; text-decoration: none; margin-right: 20px; }
+
+.back-to-top { background: #e6e6e6; border: none; padding: 10px 20px; font-size: 13px; }
+
+/* Floating Chat Icon */
+.chat-widget {
+    position: fixed; bottom: 20px; right: 20px;
+    background-color: #0067b8; color: white;
+    border-radius: 10px; padding: 10px 15px;
+    display: flex; align-items: center; gap: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    cursor: pointer;
+}
